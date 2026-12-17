@@ -6,3 +6,4 @@
 - 7: Part B: add model threshold and fairness reports
 - 8: Part C: add ticket cleaning and TF-IDF classifier
 - 9: Part C: add PyTorch embedding classifier
+- 10: Part C: add text report and routing validation
