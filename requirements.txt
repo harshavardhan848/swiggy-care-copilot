@@ -1,0 +1,9 @@
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+joblib==1.6.0
+xgboost==3.4.1
+sentence-transformers==6.3.0
+torch==2.16.0
+fastapi==0.168.2
+uvicorn==0.58.0
