@@ -7,3 +7,4 @@
 - 8: Part C: add ticket cleaning and TF-IDF classifier
 - 9: Part C: add PyTorch embedding classifier
 - 10: Part C: add text report and routing validation
+- 11: Part D: add policy chunkers and embeddings
