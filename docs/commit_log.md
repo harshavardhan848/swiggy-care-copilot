@@ -9,3 +9,4 @@
 - 10: Part C: add text report and routing validation
 - 11: Part D: add policy chunkers and embeddings
 - 12: Part D: add grounded RAG retrieval and reports
+- 13: Part E: add tools and memory implementation
