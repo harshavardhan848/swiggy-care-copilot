@@ -3,3 +3,4 @@
 - 4: Part A: add data audit and EDA reports
 - 5: Part B: add customer segmentation pipeline
 - 6: Part B: add refund-risk training and model registry
+- 7: Part B: add model threshold and fairness reports
