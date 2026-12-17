@@ -11,3 +11,4 @@
 - 12: Part D: add grounded RAG retrieval and reports
 - 13: Part E: add tools and memory implementation
 - 14: Part E: add scripted agent and scenario validation
+- 15: Part F: add FastAPI endpoints and API validation
