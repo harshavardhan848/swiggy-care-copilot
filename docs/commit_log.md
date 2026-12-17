@@ -12,3 +12,4 @@
 - 13: Part E: add tools and memory implementation
 - 14: Part E: add scripted agent and scenario validation
 - 15: Part F: add FastAPI endpoints and API validation
+- 16: Part F: finalize model card and monitoring documentation
